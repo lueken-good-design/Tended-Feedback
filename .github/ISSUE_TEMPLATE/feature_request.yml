@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest an idea or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear your ideas! Tell us what would make Tended better for you.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement.
+      placeholder: "It would be great if..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Help us understand the context behind your request.
+      placeholder: "Right now I have to... which is frustrating because..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the app
+      options:
+        - Dashboard
+        - People / Contacts
+        - Commitments
+        - Connections
+        - Scheduling / Calendar
+        - Notifications
+        - Leadership Dashboard
+        - Settings
+        - Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or mockups
+      description: If you have any visuals that help explain your idea, add them here.
+    validations:
+      required: false

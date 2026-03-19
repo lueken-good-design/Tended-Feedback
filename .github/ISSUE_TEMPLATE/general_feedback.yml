@@ -1,0 +1,34 @@
+name: General Feedback
+description: Share any other thoughts or feedback
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We appreciate all feedback — positive or constructive. Let us know what's on your mind.
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      placeholder: "I wanted to share..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the app (optional)
+      options:
+        - Dashboard
+        - People / Contacts
+        - Commitments
+        - Connections
+        - Scheduling / Calendar
+        - Notifications
+        - Leadership Dashboard
+        - Settings
+        - General / Overall
+        - Other
+    validations:
+      required: false
